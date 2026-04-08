@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amanda santos — Portfólio</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">✦ Amanda santos | NAILS</a>
+  <ul class="nav-links">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#depoimentos">Clientes</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="inicio">
+  <div class="hero-text">
+    <div class="hero-tag">Nail Designer Profissional</div>
+    <h1 class="hero-title">
+      Arte<br>nas suas <em>unhas</em>
+    </h1>
+    <p class="hero-sub">
+      Cada detalhe pensado com cuidado. Unhas que expressam a sua personalidade com elegância e durabilidade.
+    </p><br>
+    <div class="hero-btns">
+      <a href="https://online.maapp.com.br/Marizsantos" class="btn-primary" target="_blank">
+        💬 Agendar agora
+      </a>
+      <a href="#galeria" class="btn-outline">Ver portfólio</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="img5.jpg" alt="Nail art">
+    <div class="hero-image-placeholder">
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" style="background:white; padding: 6rem 2.5rem;">
+  <div class="sobre fade-in">
+    <div class="sobre-img">
+      <img src="img.jpeg" alt="Nome da nail designer">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:0.8rem;color:var(--rose);">
+      </div>
+    </div>
+    <div>
+      <div class="section-label">Sobre mim</div>
+      <h2 class="section-title">Olá, sou a <em>Amanda Santos</em></h2>
+      <p class="section-desc">
+        Apaixonada por Nails designer desde 2019, transformei meu hobby em profissão e hoje atendo clientes que buscam qualidade, criatividade e cuidado em cada detalhe. Especializada em Alongamento de unha, trabalho com produtos premium para garantir durabilidade e beleza.
+      </p>
+      <div class="sobre-detalhe">
+        <div class="sobre-item">
+          <div class="sobre-item-icon">🎓</div>
+          <div>
+            <strong>Formação</strong>
+            <p>Certificada em nail design pela Leticia Menis.</p>
+          </div>
+        </div>
+        <div class="sobre-item">
+          <div class="sobre-item-icon">✨</div>
+          <div>
+            <strong>Especialidades</strong>
+            <p>Alongamento De Unha.</p>
+          </div>
+        </div>
+        <div class="sobre-item">
+          <div class="sobre-item-icon">📍</div>
+          <div>
+            <strong>Atendimento</strong>
+            <p>Estúdio próprio. Atendimento com hora marcada.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria">
+  <div class="galeria-wrap">
+    <div class="galeria-header fade-in">
+      <div>
+        <div class="section-label">Portfólio</div>
+        <h2 class="section-title">Meus <em>trabalhos</em></h2>
+      </div>
+      <div class="galeria-filtros">
+    </div>
+    </div>
+
+    <div class="galeria-grid fade-in">
+      <!-- Item 1 (grande) -->
+      <div class="galeria-item" data-cat="nail-art">
+        <img src="img1.jpeg">
+        <div class="galeria-placeholder">
+          <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          <span>Foto destaque</span>
+        </div>
+        <div class="galeria-overlay"></div>
+      </div>
+      <!-- Item 2 -->
+      <div class="galeria-item" data-cat="gel">
+        <img src="img2.jpeg">
+        <div class="galeria-placeholder"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg><span>Foto 2</span></div>
+        <div class="galeria-overlay"></div>
+      </div>
+      <!-- Item 3 -->
+      <div class="galeria-item" data-cat="francesa">
+        <img src="img3.jpeg">
+        <div class="galeria-placeholder"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg><span>Foto 3</span></div>
+        <div class="galeria-overlay"></div>
+      </div>
+      <!-- Item 4 -->
+      <div class="galeria-item" data-cat="acrílico">
+        <img src="img4.jpeg">
+        <div class="galeria-placeholder"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg><span>Foto 4</span></div>
+        <div class="galeria-overlay"></div>
+      </div>
+      <!-- Item 5 -->
+      <div class="galeria-item" data-cat="nail-art">
+        <img src="img6.jpg">
+        <div class="galeria-placeholder"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg><span>Foto 5</span></div>
+        <div class="galeria-overlay"></div>
+      </div>
+      <!-- Item 6 -->
+      <div class="galeria-item" data-cat="gel">
+        <img src="img7.jpg">
+        <div class="galeria-placeholder"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg><span>Foto 6</span></div>
+        <div class="galeria-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos" id="servicos">
+  <div style="max-width:1100px;margin:0 auto;">
+    <div class="fade-in">
+      <div class="section-label">O que ofereço</div>
+      <h2 class="section-title">Serviços & <em>preços</em></h2>
+      <p class="section-desc">Agendamento obrigatório.</p>
+    </div>
+    <div class="servicos-grid fade-in">
+      <div class="servico-card">
+        <span class="servico-emoji">💅</span>
+        <div class="servico-nome">Aplicação</div>
+        <p class="servico-desc">Aplicação profissional. Alta durabilidade.</p>
+        <div class="servico-preco">
+          <span class="preco-moeda">R$</span>
+          <span class="preco-valor">180</span>
+        </div>
+      </div>
+      <div class="servico-card">
+        <span class="servico-emoji">🌸</span>
+        <div class="servico-nome">Manutenção</div>
+        <p class="servico-desc">25 Dias.</p>
+        <div class="servico-preco">
+          <span class="preco-moeda">R$</span>
+          <span class="preco-valor">130</span>
+        </div>
+      </div>
+      <div class="servico-card">
+        <span class="servico-emoji">✨</span>
+        <div class="servico-nome">Manutenção</div>
+        <p class="servico-desc">30 dias.</p>
+        <div class="servico-preco">
+          <span class="preco-moeda">R$</span>
+          <span class="preco-valor">150</span>
+        </div>
+      </div>
+      <div class="servico-card">
+        <span class="servico-emoji">🤍</span>
+        <div class="servico-nome">Retirada</div>
+        <p class="servico-desc">Processo de Remoção.</p>
+        <div class="servico-preco">
+          <span class="preco-moeda">R$</span>
+          <span class="preco-valor">50</span>
+        </div>
+      </div>
+      <div class="servico-card">
+        <span class="servico-emoji">🌿</span>
+        <div class="servico-nome">Repor unha</div>
+        <p class="servico-desc">Repor unha fora da manutenção.</p>
+        <div class="servico-preco">
+          <span class="preco-moeda">R$</span>
+          <span class="preco-valor">15</span>
+        </div>
+      </div>
+      <div class="servico-card">
+        <span class="servico-emoji">🎀</span>
+        <div class="servico-nome">Repor unha</div>
+        <p class="servico-desc">Repor unha na manutenção, apartir da segunda unha</p>
+        <div class="servico-preco">
+          <span class="preco-moeda">R$</span>
+          <span class="preco-valor">10</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depoimentos" id="depoimentos">
+  <div class="depoimentos-wrap">
+    <div class="fade-in" style="text-align:center;">
+      <div class="section-label" style="justify-content:center;">O que dizem</div>
+      <h2 class="section-title">Clientes <em>felizes</em></h2>
+    </div>
+    <div class="depo-grid fade-in">
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Amei o resultado! Ela tem um cuidado incrível com cada detalhe. Minha unha ficou perfeita, exatamente o que pedi."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">AM</div>
+          <div>
+            <div class="depo-nome">Ana Maria</div>
+            <div class="depo-cidade">Cliente desde 2019</div>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Profissional incrível, super cuidadosa e o ambiente é muito aconchegante."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">CS</div>
+          <div>
+            <div class="depo-nome">Camila Santos</div>
+            <div class="depo-cidade">Cliente desde 2021</div>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Indico para todas as minhas amigas! Os preços são justos e a qualidade é de salão top. Não troco por nada!"</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">JP</div>
+          <div>
+            <div class="depo-nome">Juliana Pires</div>
+            <div class="depo-cidade">Cliente desde 2023</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" style="background:white;">
+  <div class="contato-wrap fade-in">
+    <div>
+      <div class="section-label">Vamos conversar</div>
+      <h2 class="section-title">Agende seu <em>horário</em></h2>
+      <p class="section-desc">Fale comigo pelo WhatsApp ou me siga no Instagram para ver mais trabalhos e novidades!</p>
+      <div class="contato-btns">
+        <a href="https://wa.me/5515996260019?text=Oi!%20Quero%20agendar%20um%20horário" class="btn-whatsapp" target="_blank">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp — agendar agora
+        </a>
+        <a href="https://www.instagram.com/amandasantos_unhas/" class="btn-instagram" target="_blank">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          Instagram — ver mais trabalhos
+        </a>
+      </div>
+    </div>
+    <div class="contato-info">
+      <div class="contato-info-item">
+        <div class="ci-icon">📍</div>
+        <div>
+          <div class="ci-label">Localização</div>
+          <div class="ci-val">Novo Horizonte, Sorocaba — SP</div>
+        </div>
+      </div>
+      <div class="contato-info-item">
+        <div class="ci-icon">🕐</div>
+        <div>
+          <div class="ci-label">Horário de atendimento</div>
+          <div class="ci-val">Seg–Sex: 9h às 19h <br> Sab: 07h às 11:30 </div>
+        </div>
+      </div>
+      <div class="contato-info-item">
+        <div class="ci-icon">📱</div>
+        <div>
+          <div class="ci-label">WhatsApp</div>
+          <div class="ci-val">(15) 99626-0019</div>
+        </div>
+      </div>
+      <div class="contato-info-item">
+        <div class="ci-icon">📸</div>
+        <div>
+          <div class="ci-label">Instagram</div>
+          <div class="ci-val">@amandasantos_unhas</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p style="margin-bottom:0.5rem;">
+    <a href="#">✦ Nail Studio</a> &nbsp;·&nbsp; Feito com 💗 &nbsp;·&nbsp; Todos os direitos reservados
+  </p>
+  <p style="font-size:0.72rem;">Developed by <a href="#">Alex Antonio</a></p>
+</footer>
+
+<script>
+  // Filtro da galeria
+  function filtrar(btn, categoria) {
+    document.querySelectorAll('.filtro-btn').forEach(b => b.classList.remove('ativo'));
+    btn.classList.add('ativo');
+    document.querySelectorAll('.galeria-item').forEach(item => {
+      if (categoria === 'todos' || item.dataset.cat === categoria) {
+        item.style.display = '';
+      } else {
+        item.style.display = 'none';
+      }
+    });
+  }
+
+  // Animação de entrada ao rolar
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
